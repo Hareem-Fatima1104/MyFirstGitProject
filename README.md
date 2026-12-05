@@ -5,3 +5,4 @@ This project demonstrates Git and GitHub basics.
 ## Getting Stated
 
 Place your work in the drafts/ folder.
+Complete[CHECKLIST.md](CHeCKLIST.md), then place your work in the drafts/folder.
