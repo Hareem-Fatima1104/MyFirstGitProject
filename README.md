@@ -2,6 +2,6 @@ This is my first Git project
 Learning Git and GitHub is Fun!
 This project demonstrates Git and GitHub basics.
 
-## Getting Stated
+## Getting Started
 
-Place your work in the submissions/ folder.
+Complete [CHECKLIST.md](CHECKLIST.md), then place your work in the submissions/ folder.
